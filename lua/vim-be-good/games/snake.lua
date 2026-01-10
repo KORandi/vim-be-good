@@ -44,7 +44,7 @@ end
 function Snake:getConfig()
     log.info("getConfig", self.difficulty, GameUtils.difficultyToTime[self.difficulty])
     return {
-        roundTime = 1000000,
+        roundTime = 1,
         noCursor = true,
         canEndRound = true,
     }
